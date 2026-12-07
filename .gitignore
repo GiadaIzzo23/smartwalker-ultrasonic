@@ -1,0 +1,24 @@
+build/
+install/
+log/
+.vscode/
+__pycache__/
+*.egg-info/
+*.pyc
+
+# Arduino build output
+*.hex
+*.elf
+build-*/
+
+# Editors and OS
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Never commit secrets
+.env
+*.pem
+*.key
