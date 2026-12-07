@@ -1,7 +1,7 @@
 # Low-cost ultrasonic obstacle detection for a smart walker
 
 > **Developed as part of my Bachelor's thesis within the IAS-Lab (Intelligent Autonomous Systems Lab), Neurorobotics group, Department of Information Engineering, University of Padua (UNIPD), for the EasyWalk smart walker.**
-> Thesis: *Design and Implementation of a Low-Cost Ultrasonic Obstacle Detection System for Smart Walkers*, Giada Izzo, 2026. Supervisor: Prof. Luca Tonin. [Read it online](https://giadaizzo23.github.io/#projects).
+> Thesis: *Design and Implementation of a Low-Cost Ultrasonic Obstacle Detection System for Smart Walkers*, Giada Izzo, 2026. Supervisor: Prof. Luca Tonin. [PDF in this repository](docs/Izzo_Giada_thesis.pdf) · [Read it online](https://giadaizzo23.github.io/#projects).
 
 This repository is the code **as it was at the end of the thesis**. The package continues in the lab's repository, [EasyWalk-smartwalker/easywalk_ultrasonic](https://github.com/EasyWalk-smartwalker/easywalk_ultrasonic), where Anna Polato later moved it to a new firmware (v2.0) that streams raw time of flight, with temperature compensation and per-sensor calibration.
 
